@@ -22,7 +22,7 @@ const AdminPostForm = () => {
   const handleSubmit = async (e) => {
     e.preventDefault();
     if (id) {
-      await updatePost(id, formData);
+      await updatePost(id, { post: formData });
     } else {
       await createPost({ post: formData });
     }

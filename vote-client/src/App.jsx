@@ -3,6 +3,7 @@ import { BrowserRouter as Router, Routes, Route, Link } from 'react-router-dom';
 import Blog from './pages/Blog';
 import Admin from './pages/Admin';
 import AdminPostForm from './pages/AdminPostForm';
+import PostShow from './pages/PostShow';
 import './index.css';
 
 function App() {
@@ -21,6 +22,7 @@ function App() {
       <main className="main-content">
         <Routes>
           <Route path="/" element={<Blog />} />
+          <Route path="/posts/:id" element={<PostShow />} />
           <Route path="/admin" element={<Admin />} />
           <Route path="/admin/new" element={<AdminPostForm />} />
           <Route path="/admin/edit/:id" element={<AdminPostForm />} />
